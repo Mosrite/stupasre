@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Portfolio Dashboard · November 2026</title>
+<title>Portfolio Dashboard · December 2026</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#111827;color:#f9fafb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:13px;padding:24px}
@@ -62,7 +62,7 @@ svg text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 </head>
 <body>
 <h1>Portfolio Dashboard</h1>
-<p class="subtitle">5 properties · November 2026 · Based on actual payments · All figures EUR/month</p>
+<p class="subtitle">5 properties · December 2026 · Based on actual payments · All figures EUR/month</p>
 
 <div class="tabs">
   <button class="tab active" onclick="showTab('overview')">Portfolio Overview</button>
@@ -311,18 +311,18 @@ const TURNOVER = {
   ]},
 };
 
-// Original loan amounts (from Kreditauszahlung entries in DKB CSVs) and cumulative Tilgung paid to November 2026.
+// Original loan amounts (from Kreditauszahlung entries in DKB CSVs) and cumulative Tilgung paid to December 2026.
 // rate = contracted fixed nominal interest rate (% p.a.) from Airtable Mortgages (base appOKVoE79fxV1WlI,
 // table tblzPfCilCWqcnvNS, field fldZ3CQuic5n4cf0s). Used for the Anschlussfinanzierung balance projection.
 const MORTGAGE_DATA = {
-  berlin:    {loanAmt:298000, tilgungPaid:15296.63,  purchaseDate:'2024-07-12', zinsbindung:'30.07.2034', rate:4.06},
-  eschweiler:{loanAmt:89000,  tilgungPaid:10876.84,  purchaseDate:'2021-01-01', zinsbindung:'30.12.2035', rate:1.62,
+  berlin:    {loanAmt:298000, tilgungPaid:15828.01,  purchaseDate:'2024-07-12', zinsbindung:'30.07.2034', rate:4.06},
+  eschweiler:{loanAmt:89000,  tilgungPaid:11038.32,  purchaseDate:'2021-01-01', zinsbindung:'30.12.2035', rate:1.62,
               zi:107.00,      ti:161.48},
               // Volksbank Immobiliar only. zi/ti/tilgungPaid used for mortgage tab and KNK break-even (DSL private loan excluded).
               // Remaining balance: 89k − 10,876.84 = €78,123.16.
-  huegelstr: {loanAmt:420000, tilgungPaid:31665.31,  purchaseDate:'2023-06-30', zinsbindung:'30.05.2033', rate:4.03},
-  ohmstr:    {loanAmt:400000, tilgungPaid:26303.62,  purchaseDate:'2023-09-08', zinsbindung:'30.09.2033', rate:4.28},
-  leipzig:   {loanAmt:123000, tilgungPaid:7853.98,   purchaseDate:'2023-11-01', zinsbindung:'30.07.2033', rate:4.18},
+  huegelstr: {loanAmt:420000, tilgungPaid:32468.65,  purchaseDate:'2023-06-30', zinsbindung:'30.05.2033', rate:4.03},
+  ohmstr:    {loanAmt:400000, tilgungPaid:27045.44,  purchaseDate:'2023-09-08', zinsbindung:'30.09.2033', rate:4.28},
+  leipzig:   {loanAmt:123000, tilgungPaid:8081.52,   purchaseDate:'2023-11-01', zinsbindung:'30.07.2033', rate:4.18},
 };
 
 // Per-transaction KNK breakdown for hover tooltips.
